@@ -1,33 +1,33 @@
 class Tegas < Formula
   desc "Strict document format: check, export and verify"
   homepage "https://github.com/straventa/tegas"
-  version "0.2.0"
+  version "0.2.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/straventa/tegas/releases/download/v0.2.0/tegas-macos-arm64"
-      sha256 "76367d6d7530dbf88eb19242df9b917436c38b03af0a4c7cd304c75b5a2a8098"
+      url "https://github.com/straventa/tegas/releases/download/v0.2.1/tegas-macos-arm64"
+      sha256 "05d60872031ed581853a21905b9e3884b1fdb882afe0a3a2ebd5682beca1d684"
     end
     on_intel do
-      url "https://github.com/straventa/tegas/releases/download/v0.2.0/tegas-macos-x86_64"
-      sha256 "603fd49c0785e697865e43fa8d37aabc7231408be53ed9e9cf1e51945f196e8f"
+      url "https://github.com/straventa/tegas/releases/download/v0.2.1/tegas-macos-x86_64"
+      sha256 "246c6b2933fe4919ffe1acea042f892d0b24510cf7dd20302520a5d0c353c80c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/straventa/tegas/releases/download/v0.2.0/tegas-linux-arm64"
-      sha256 "a5f23ebb1f86b73acbb383fda2e05acaf9b57298927a18fa4b0446d0b02cc9cd"
+      url "https://github.com/straventa/tegas/releases/download/v0.2.1/tegas-linux-arm64"
+      sha256 "0ff0133a1ab08a3b1996600f48683311043b6c00670a825730fe9f63121fc2a9"
     end
     on_intel do
-      url "https://github.com/straventa/tegas/releases/download/v0.2.0/tegas-linux-x86_64"
-      sha256 "691557805b9101d70078830dd9226d11e4be2d8188274b8b2422beaff85cbb7b"
+      url "https://github.com/straventa/tegas/releases/download/v0.2.1/tegas-linux-x86_64"
+      sha256 "b10e484e2567a82f54887d363a4b6c4a439d2b006eb931d3df71b4bc6cc9e0f2"
     end
   end
 
   resource "notices" do
-    url "https://github.com/straventa/tegas/releases/download/v0.2.0/THIRD-PARTY-NOTICES.txt"
+    url "https://github.com/straventa/tegas/releases/download/v0.2.1/THIRD-PARTY-NOTICES.txt"
     sha256 "825b4d9cc98fa4d8b767f446dd98af6e7cf15f91e523f289df469592302c2706"
   end
 
