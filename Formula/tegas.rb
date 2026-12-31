@@ -1,34 +1,34 @@
 class Tegas < Formula
   desc "Strict document format: check, export and verify"
   homepage "https://github.com/straventa/tegas"
-  version "0.4.1"
+  version "0.5.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/straventa/tegas/releases/download/v0.4.1/tegas-macos-arm64"
-      sha256 "c191814aa3c8d761985420df45e2a4a5d8c26f4283a41b39b391e3e3f5e3e667"
+      url "https://github.com/straventa/tegas/releases/download/v0.5.0/tegas-macos-arm64"
+      sha256 "6ff9c5967c6e4056472ebf01239e89314c92b4512e0a39367858fe2d6d912583"
     end
     on_intel do
-      url "https://github.com/straventa/tegas/releases/download/v0.4.1/tegas-macos-x86_64"
-      sha256 "7439123a9f9138fe92c1349298f7e5e5c9a058ffd4f0d07ef0696c59e3f18302"
+      url "https://github.com/straventa/tegas/releases/download/v0.5.0/tegas-macos-x86_64"
+      sha256 "c2d3e82b9d927ef74a20a3e7234ff367b221c96a9fbcc3c117491eeba427d173"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/straventa/tegas/releases/download/v0.4.1/tegas-linux-arm64"
-      sha256 "e7710868118814f7991c8e7f2cecd770142c7606001efd94a0ebf138d2c7505f"
+      url "https://github.com/straventa/tegas/releases/download/v0.5.0/tegas-linux-arm64"
+      sha256 "78836ebcba3c10feca7c9ce5c96de1eb5b1312d6b741d2ed383e72832e4290a2"
     end
     on_intel do
-      url "https://github.com/straventa/tegas/releases/download/v0.4.1/tegas-linux-x86_64"
-      sha256 "e74030714638eeed0734d913aee1350b2bdfa7a660fff94aaabbe72dbc21ad78"
+      url "https://github.com/straventa/tegas/releases/download/v0.5.0/tegas-linux-x86_64"
+      sha256 "4b9e095cf8c85c3130207a6e9b4d41107d8aa97e32abe5d2de37787c143047a7"
     end
   end
 
   resource "notices" do
-    url "https://github.com/straventa/tegas/releases/download/v0.4.1/THIRD-PARTY-NOTICES.txt"
-    sha256 "825b4d9cc98fa4d8b767f446dd98af6e7cf15f91e523f289df469592302c2706"
+    url "https://github.com/straventa/tegas/releases/download/v0.5.0/THIRD-PARTY-NOTICES.txt"
+    sha256 "85f71014ad7140eb462b86f8120e0bdbb116b133c22dd68034f811b317aa5079"
   end
 
   def install
